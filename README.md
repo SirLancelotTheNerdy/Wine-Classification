@@ -1,5 +1,5 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ebG3tRYa)
-# Assignment: End-to-End Machine Learning Project
+
+# End-to-End Machine Learning Project
 
 ## Introduction
 In this final project, you will apply the full range of concepts covered throughout the course (Weeks 1–5) to build a complete machine learning solution from start to finish. You’ll choose a dataset, frame a machine learning problem, clean and preprocess the data, select and engineer features, train and evaluate models, consider ethical and fairness aspects, interpret your model’s predictions, and discuss real-world deployment and maintenance strategies.
